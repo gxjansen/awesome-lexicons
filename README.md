@@ -86,6 +86,14 @@ Lexicons are how custom data types are described in AT Protocol. This list is a 
 * Creator [@seabass](https://bsky.app/profile/seabass.bsky.social)
 * Namespace `blue.flashes.*`
 
+## Sifa Professional Network
+
+* App https://sifa.id
+* Bluesky Account [@sifa.id](https://bsky.app/profile/sifa.id)
+* GitHub https://github.com/singi-labs/sifa-lexicons/tree/main/lexicons/id/sifa
+* Devs [Guido @singi.dev](https://bsky.app/profile/singi.dev)
+* Namespace `id.sifa.*`
+
 ## atmo.lol
 * Repository https://tangled.sh/@mchal.lol/atmo.lol
 * Creator [@mchal.lol](https://bsky.app/profile/did:plc:w3aonw33w3mz3mwws34x5of6)
