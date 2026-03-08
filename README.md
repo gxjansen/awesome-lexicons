@@ -86,6 +86,14 @@ Lexicons are how custom data types are described in AT Protocol. This list is a 
 * Creator [@seabass](https://bsky.app/profile/seabass.bsky.social)
 * Namespace `blue.flashes.*`
 
+## Barazo Forum
+
+* App https://barazo.forum
+* Bluesky Account [@barazo.forum](https://bsky.app/profile/barazo.forum)
+* GitHub https://github.com/singi-labs/barazo-lexicons/tree/main/lexicons/forum/barazo
+* Devs [Guido @singi.dev](https://bsky.app/profile/singi.dev)
+* Namespace `forum.barazo.*`
+
 ## atmo.lol
 * Repository https://tangled.sh/@mchal.lol/atmo.lol
 * Creator [@mchal.lol](https://bsky.app/profile/did:plc:w3aonw33w3mz3mwws34x5of6)
